@@ -1,0 +1,13 @@
+# Derlenmiş dosyalar
+__pycache__/
+*.pyc
+
+# Veri dosyaları
+data/
+*.npy
+
+# Streamlit cache
+.streamlit/
+
+# Ortam dosyaları
+.env
